@@ -20,18 +20,6 @@ For many years people have printed back to the screen.`,
 	},
 }
 
-var cmdCreate = &cobra.Command{
-	Use:   "create-template [template] [dir-name]",
-	Short: "Create a project from a template",
-	Long:  "Create a project from a template",
-	Run: func(cmd *cobra.Command, args []string) {
-		fmt.Println("Creating project of template", args[0], "in dir", args[1])
-		// mkdir
-
-		// copy from templates
-	},
-}
-
 var rootCmd = &cobra.Command{
 	Use:   "create-from-template",
 	Short: "Create a project from a template",
